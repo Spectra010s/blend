@@ -1,0 +1,4 @@
+{
+  "$schema": "https://unpkg.com/pkgpin/schema.json",
+  "exclude": ["eslint", "typescript"]
+}
