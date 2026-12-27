@@ -12,4 +12,4 @@ const withSerwist = withSerwistInit({
   additionalPrecacheEntries: [{ url: '/~offline', revision }],
 });
 
-export default withSerwist({});
+export default withSerwist({ turbopack: {} });
